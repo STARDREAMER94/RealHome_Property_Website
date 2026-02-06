@@ -1,0 +1,171 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#body1 {
+    background-image: url('images/agentbg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+
+/*header {
+    background-color: #33333300;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+
+#Webname{
+   text-align: center;
+color: #ffffff;
+font-size: 30px;
+ 
+}
+*/
+
+ nav a {
+  color: #f2f2f2;
+  background-color: #00000000;
+  border-color: #00000000;
+text-align: center;
+padding: 0px 0px;
+text-decoration: none;
+font-size: 1.5rem;
+/*transition: background-color 0.3s ease, color 0.3s ease;*/
+}
+
+nav a:hover{
+background-color: #3f3a41ec;
+color: #ffffff;
+}
+
+
+#container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+#agents {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px;
+}
+
+#agents div {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: calc(33% - 20px);
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+}
+    
+
+#agents div:hover {
+    transform: scale(1.05);
+}
+
+#agents img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#agents h2 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+#agents p {
+    margin: 5px 0;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    #agents > div {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    #agents > div {
+        width: 100%;
+    }
+}
+
+#agent-detail {
+    text-align: center;
+    background: #ecececee;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+#agent-detail img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#agent-detail h2 {
+    margin: 10px 0;
+    color: #333;
+}
+
+#agent-detail p {
+    margin: 5px 0;
+    color: #3a3939;
+}
+
+.a-ref {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #6E6A5B;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #ff9800;
+   font-size: 15px;
+}
+
+
+
+a:hover {
+    background-color: #574339;
+    color: #fff;
+}
+
+
+
+ 

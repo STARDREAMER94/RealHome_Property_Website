@@ -1,0 +1,130 @@
+body {
+    background: url(images/img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    height: 115vh; 
+    margin: 0; 
+    padding: 0;
+}
+
+/* Ensure the input resizes based on screen size */
+input {
+    border-radius: 5px;
+    border: 2px solid #16588d5d;
+    padding: 5px;
+    width: 95%; 
+    height: 35px;
+    font-size: 18px;
+}
+
+/* Center paragraph and make font size responsive */
+#para1 {
+    margin-top: 60px;
+    font-size: 4vw; 
+    text-align: center;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+#check {
+    width: 20px;
+    height: 25px;
+}
+
+/* Responsive div with margin adjustments */
+div {
+    background-color: #d3d3d3b8;
+    border: 12px solid #adb8c321;
+    padding: 25px;
+    margin: 10%; 
+}
+
+/* Form alignment adjusted */
+form {
+    padding-left: 10%; 
+    font-size: 22px;
+    text-align: left;
+    color: rgb(0, 0, 0);
+    border-radius: 15px;
+}
+
+/* Responsive anchor links */
+a {
+    color: rgb(8, 22, 41);
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 39px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(19, 66, 133);
+    font-size: 21px;
+}
+
+/* Centered button with adjustments for smaller screens */
+button {
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    margin-left: 40%;
+}
+
+button:hover {
+    background-color: #3978acfb;
+    color: white;
+}
+
+/* Error message styling */
+.error-message {
+    background-color: rgb(183, 197, 223);
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid rgb(47, 4, 104);
+    border-radius: 5px;
+    width: 50%;
+    margin: 20px auto;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    body {
+        margin: 20px;
+        height: 150vh;
+    }
+    
+    input {
+        width: 90%; 
+    }
+    
+    div {
+        margin: 5%; 
+    }
+    
+    form {
+        padding-left: 5%; 
+    }
+    
+    button {
+        margin-left: 20%; 
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 20px;
+        height: 98vh;
+    }
+
+    #para1 {
+        font-size: 6vw; 
+    }
+
+    button {
+        width: 80%; 
+        margin-left: 10%; 
+    }
+}

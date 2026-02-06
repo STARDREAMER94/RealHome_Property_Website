@@ -1,0 +1,55 @@
+ #body3 {background: url(images/img3.jpg); 
+ 		background-repeat: no-repeat;
+ 	 		background-size: cover;
+ 		margin: 60px;
+ 		
+ 	}
+
+ input {
+ 	  border-radius: 5px;
+  border: 2px solid #216ead4d;
+  padding: 2px;
+  width: 200px;
+  height: 25px;
+}
+
+
+ #para1{
+ 	margin-top: 60px;
+ 	font-size: 40px;
+ 	text-align: center;
+ 	font: bold;
+ 	color: white;
+}
+
+#check{
+	 width: 20px;
+  height: 25px;
+}
+div {
+
+  background-color: #d3d3d3b8;
+  width: 500px;
+  border: 12px solid #adb8c321;
+  padding: 25px;
+  margin: 150px;
+}
+
+form
+{	padding-left: 125px;
+	font-size: 19px;
+	text-align: left;
+	color: white;
+	border-radius: 15px;
+
+}
+
+#links 
+	{
+ 	color: white;
+ 	font-size: 20px;
+ 	text-align: center;
+ 	padding-bottom: 39px
+
+ }
+

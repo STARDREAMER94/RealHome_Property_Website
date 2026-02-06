@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/agentbg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+
+#container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+    padding: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    color: #000000;
+    padding: 20px 0;
+}
+
+#agents {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+#agents div {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: calc(33% - 20px);
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+}
+
+#agents div:hover {
+    transform: scale(1.05);
+}
+
+#agents img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#agents h2 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+#agents p {
+    margin: 5px 0;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    #agents > div {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    #agents > div {
+        width: 100%;
+    }
+}
+
+#agent-detail {
+    text-align: center;
+    background: #ecececee;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+#agent-detail img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#agent-detail h2 {
+    margin: 10px 0;
+    color: #333;
+}
+
+#agent-detail p {
+    margin: 5px 0;
+    color: #3a3939;
+}
+
+a {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #03366d;
+    border: 1px solid #00448d;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #fff;
+   font-size: 15px;
+}
+
+
+
+a:hover {
+    background-color: #084688;
+    color: #fff;
+}
